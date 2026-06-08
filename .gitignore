@@ -1,0 +1,15 @@
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Office lock files
+~$*
+
+# Tool caches
+.playwright-mcp/
+
+# OS
+.DS_Store
+Thumbs.db
